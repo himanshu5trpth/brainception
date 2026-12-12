@@ -19,6 +19,7 @@ from .engine import (
 )
 from .policy import PolicyContext, create_action_intent, ensure_contained_path, verify_action_intent
 from .storage import TraceStore, to_jsonld
+from .telemetry import emit_otel_spans
 
 __version__ = "1.0.0"
 
@@ -38,6 +39,7 @@ __all__ = [
     "create_action_intent",
     "decide_policy",
     "diagnose_trace",
+    "emit_otel_spans",
     "ensure_contained_path",
     "observe_events",
     "replay_trace",

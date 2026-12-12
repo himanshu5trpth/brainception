@@ -35,6 +35,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
+otel = ["opentelemetry-api"]
 
 [project.scripts]
 brainception = "brainception_cli:main"
